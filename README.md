@@ -11,7 +11,7 @@
 <!-- Monospace Real-Time Terminal Typing -->
 <p align="center">
   <a href="https://github.com/Aadityasingh08">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1200&color=38BDF8&center=true&vCenter=true&width=780&lines=System.init(%22Aditya_Singh%22)%3B;Specializing+in+Distributed+Systems%2C+Cyber+Forensics+%26+AI;Lead+Architect+of+MailtraceAI+%E2%80%94+Email+Forensic+Suite;Active+Portfolio+of+12+Open-Source+Architectures%3B;Engineering+high-performance+software+with+zero+compromise." alt="Terminal Output" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1200&color=38BDF8&center=true&vCenter=true&width=780&lines=System.init(%22Aditya_Singh%22)%3B;Specializing+in+Distributed+Systems%2C+Cyber+Forensics+%26+AI;Lead+Architect+of+MailtraceAI+%E2%80%94+Email+Forensic+Suite;Portfolio+of+12+Production-Grade+Open-Source+Systems%3B;Engineering+high-performance+software+with+zero+compromise." alt="Terminal Output" />
   </a>
 </p>
 
@@ -29,8 +29,8 @@
 <!-- Minimal Quick Anchors -->
 <p align="center">
   <a href="#-executive-dossier"><code>[ DOSSIER ]</code></a> &nbsp;•&nbsp;
-  <a href="#-technical-arsenal"><code>[ TECH ARSENAL ]</code></a> &nbsp;•&nbsp;
-  <a href="#-featured-systems"><code>[ 12 SYSTEMS ]</code></a> &nbsp;•&nbsp;
+  <a href="#-technical-arsenal"><code>[ TECH STACK ]</code></a> &nbsp;•&nbsp;
+  <a href="#-featured-systems"><code>[ 12 REPOSITORIES ]</code></a> &nbsp;•&nbsp;
   <a href="#-github-telemetry"><code>[ TELEMETRY ]</code></a> &nbsp;•&nbsp;
   <a href="#-signature--manifest"><code>[ SIGNATURE ]</code></a>
 </p>
@@ -67,32 +67,55 @@
 ---
 
 <a name="-technical-arsenal"></a>
-### 🛠️ Technical Arsenal & Engineering Radar
+### 🛠️ Technical Arsenal & Core Stack
 
 <div align="center">
 
-<!-- Bespoke 4-Quadrant Cyber HUD Tech Arsenal SVG -->
-<img src="./assets/tech-arsenal.svg" width="100%" alt="Technical Arsenal Matrix Specification"/>
-
-<br/><br/>
-
-<!-- Interactive High-Resolution Tooling Grid -->
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,react,nextjs,vite,tailwind,nodejs,express,mongodb,postgres,firebase,supabase,docker,linux,git,github,postman,vercel,figma&perline=11" alt="Skill Matrix" />
-  </a>
+  <i>Curated matrix of languages, frameworks, distributed architectures, and cyber tooling:</i>
 </p>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <b>💻 Languages &amp; Core Runtimes</b><br/><br/>
+      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,python,cpp,c,html,css" alt="Languages"/></a><br/><br/>
+      <code>TypeScript</code> • <code>JavaScript</code> • <code>Python</code> • <code>C++</code> • <code>SQL</code>
+    </td>
+    <td align="center" width="50%">
+      <b>🌐 Frontend UI Architecture</b><br/><br/>
+      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,redux,sass" alt="Frontend"/></a><br/><br/>
+      <code>React 18</code> • <code>Next.js</code> • <code>Vite</code> • <code>TailwindCSS</code> • <code>Redux</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <b>⚡ Backend &amp; Cloud Databases</b><br/><br/>
+      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase,supabase" alt="Backend"/></a><br/><br/>
+      <code>Node.js</code> • <code>Express</code> • <code>MongoDB</code> • <code>PostgreSQL</code> • <code>Supabase</code>
+    </td>
+    <td align="center" width="50%">
+      <b>🛡️ DevOps &amp; Cyber Tooling</b><br/><br/>
+      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,linux,git,github,postman,vercel" alt="Tools"/></a><br/><br/>
+      <code>Docker</code> • <code>Linux</code> • <code>Git/GitHub</code> • <code>Postman</code> • <code>Vercel</code>
+    </td>
+  </tr>
+</table>
 
 </div>
 
 ---
 
 <a name="-featured-systems"></a>
-### 🛡️ Complete Repository Fleet (All 12 Systems)
+### 🚀 Complete Repository Fleet (All 12 Systems)
+
+<p align="center">
+  <i>Every repository is engineered with dedicated architecture and real-time floating visual telemetry:</i>
+</p>
 
 <div align="center">
 
-#### 🚀 Tier 1 • Flagship AI & Cyber Forensics
+#### 🛡️ Tier 1 • Flagship AI & Cyber Forensics
 
 <!-- Row 1: MailtraceAI & IdeaForge -->
 <p align="center">
