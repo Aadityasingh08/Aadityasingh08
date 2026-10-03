@@ -20,30 +20,37 @@
   <style>
     .mono { font-family: 'SF Mono', 'Fira Code', 'Courier New', monospace; }
     .display { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes floatElement { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @keyframes floatParticle { 0%, 100% { transform: translate(0, 0); opacity: 0.2; } 50% { transform: translate(6px, -8px); opacity: 0.7; } }
     @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    .floating-badge { animation: floatElement 3s ease-in-out infinite; }
+    .floating-icon { animation: floatElement 3.5s ease-in-out infinite; }
+    .p1 { animation: floatParticle 4s ease-in-out infinite; }
     .live-dot { animation: pulse 2s infinite ease-in-out; }
   </style>
 
-  <!-- Card Body -->
   <rect width="440" height="230" rx="14" fill="url(#bgSahayta)"/>
   <rect width="440" height="230" rx="14" fill="url(#gridSahayta)"/>
   <rect x="2" y="2" width="436" height="226" rx="13" fill="none" stroke="url(#borderSahayta)" stroke-width="1.5"/>
 
-  <!-- Top Metadata Bar -->
+  <circle cx="390" cy="50" r="2" fill="#FB7185" class="p1"/>
+
   <g class="mono" font-size="10">
     <rect x="20" y="16" width="145" height="20" rx="4" fill="#F43F5E" fill-opacity="0.12" stroke="#F43F5E" stroke-opacity="0.4" stroke-width="0.8"/>
     <text x="30" y="30" fill="#FB7185" font-weight="600" letter-spacing="1">CRISIS RESPONSE</text>
 
-    <!-- Live Status Pill -->
-    <rect x="315" y="16" width="105" height="20" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
-    <circle cx="328" cy="26" r="3.5" fill="#F43F5E" class="live-dot"/>
-    <text x="337" y="30" fill="#CBD5E1" font-size="9.5" font-weight="600">DISASTER OPS</text>
+    <g class="floating-badge">
+      <rect x="315" y="16" width="105" height="20" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="328" cy="26" r="3.5" fill="#F43F5E" class="live-dot"/>
+      <text x="337" y="30" fill="#CBD5E1" font-size="9.5" font-weight="600">DISASTER OPS</text>
+    </g>
   </g>
 
-  <!-- Project Icon + Title -->
   <g>
-    <rect x="20" y="48" width="38" height="38" rx="8" fill="#300d14" stroke="#F43F5E" stroke-width="1" stroke-opacity="0.5"/>
-    <text x="30" y="74" font-size="18">🚨</text>
+    <g class="floating-icon">
+      <rect x="20" y="48" width="38" height="38" rx="8" fill="#300d14" stroke="#F43F5E" stroke-width="1" stroke-opacity="0.5"/>
+      <text x="30" y="74" font-size="18">🚨</text>
+    </g>
 
     <text x="68" y="70" class="display" font-size="21" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">
       Sahayta 2.0
@@ -53,7 +60,6 @@
     </text>
   </g>
 
-  <!-- Description Body -->
   <text x="20" y="114" class="display" font-size="12" fill="#E2E8F0" font-weight="500">
     Hyperlocal Crisis Response &amp; AI Disaster Management Suite.
   </text>
@@ -64,7 +70,6 @@
     and tactical high-contrast field operational accessibility.
   </text>
 
-  <!-- Tech Stack Chips -->
   <g class="mono" font-size="9.5">
     <rect x="20" y="166" width="68" height="20" rx="4" fill="#0F172A" stroke="#334155" stroke-width="0.8"/>
     <text x="28" y="180" fill="#FB7185">AI-Triage</text>
@@ -79,7 +84,6 @@
     <text x="258" y="180" fill="#FACC15">Crisis-Ops</text>
   </g>
 
-  <!-- Card Action Footer -->
   <line x1="20" y1="198" x2="420" y2="198" stroke="#1E293B" stroke-width="0.8"/>
   <g class="mono" font-size="10">
     <text x="20" y="217" fill="#64748B">REPOSITORY: Aadityasingh08/Sahayta-2.0</text>

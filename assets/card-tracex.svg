@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 230" width="440" height="230">
+  <defs>
+    <linearGradient id="bgTracex" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140b04"/>
+      <stop offset="60%" stop-color="#241508"/>
+      <stop offset="100%" stop-color="#0e0703"/>
+    </linearGradient>
+
+    <linearGradient id="borderTracex" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#F97316" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0.8"/>
+    </linearGradient>
+
+    <pattern id="gridTracex" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#F59E0B" stroke-width="0.5" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .mono { font-family: 'SF Mono', 'Fira Code', 'Courier New', monospace; }
+    .display { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes floatElement { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @keyframes floatParticle { 0%, 100% { transform: translate(0, 0); opacity: 0.2; } 50% { transform: translate(6px, -8px); opacity: 0.7; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    .floating-badge { animation: floatElement 3.1s ease-in-out infinite; }
+    .floating-icon { animation: floatElement 3.6s ease-in-out infinite; }
+    .p1 { animation: floatParticle 4s ease-in-out infinite; }
+    .live-dot { animation: pulse 2s infinite ease-in-out; }
+  </style>
+
+  <rect width="440" height="230" rx="14" fill="url(#bgTracex)"/>
+  <rect width="440" height="230" rx="14" fill="url(#gridTracex)"/>
+  <rect x="2" y="2" width="436" height="226" rx="13" fill="none" stroke="url(#borderTracex)" stroke-width="1.5"/>
+
+  <circle cx="390" cy="50" r="2" fill="#F59E0B" class="p1"/>
+
+  <g class="mono" font-size="10">
+    <rect x="20" y="16" width="135" height="20" rx="4" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-opacity="0.4" stroke-width="0.8"/>
+    <text x="30" y="30" fill="#FBBF24" font-weight="600" letter-spacing="1">NETWORK TRACING</text>
+
+    <g class="floating-badge">
+      <rect x="315" y="16" width="105" height="20" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="328" cy="26" r="3.5" fill="#F59E0B" class="live-dot"/>
+      <text x="337" y="30" fill="#CBD5E1" font-size="9.5" font-weight="600">TELEMETRY</text>
+    </g>
+  </g>
+
+  <g>
+    <g class="floating-icon">
+      <rect x="20" y="48" width="38" height="38" rx="8" fill="#361f09" stroke="#F59E0B" stroke-width="1" stroke-opacity="0.5"/>
+      <text x="30" y="74" font-size="18">⚡</text>
+    </g>
+
+    <text x="68" y="70" class="display" font-size="21" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">
+      TraceX
+    </text>
+    <text x="68" y="85" class="mono" font-size="10" fill="#FBBF24" letter-spacing="0.5">
+      network.telemetry // packet-analyzer
+    </text>
+  </g>
+
+  <text x="20" y="114" class="display" font-size="12" fill="#E2E8F0" font-weight="500">
+    Advanced Network Packet &amp; Routing Investigation Engine.
+  </text>
+  <text x="20" y="132" class="display" font-size="11" fill="#94A3B8">
+    Visualizes packet hops, latency spikes, and route anomalies
+  </text>
+  <text x="20" y="148" class="display" font-size="11" fill="#94A3B8">
+    with real-time diagnostics and automated threat tagging.
+  </text>
+
+  <g class="mono" font-size="9.5">
+    <rect x="20" y="166" width="62" height="20" rx="4" fill="#0F172A" stroke="#334155" stroke-width="0.8"/>
+    <text x="28" y="180" fill="#FBBF24">Network</text>
+
+    <rect x="88" y="166" width="68" height="20" rx="4" fill="#0F172A" stroke="#334155" stroke-width="0.8"/>
+    <text x="96" y="180" fill="#F97316">Telemetry</text>
+
+    <rect x="162" y="166" width="76" height="20" rx="4" fill="#0F172A" stroke="#334155" stroke-width="0.8"/>
+    <text x="170" y="180" fill="#38BDF8">Diagnostic</text>
+
+    <rect x="244" y="166" width="80" height="20" rx="4" fill="#0F172A" stroke="#334155" stroke-width="0.8"/>
+    <text x="252" y="180" fill="#34D399">JavaScript</text>
+  </g>
+
+  <line x1="20" y1="198" x2="420" y2="198" stroke="#1E293B" stroke-width="0.8"/>
+  <g class="mono" font-size="10">
+    <text x="20" y="217" fill="#64748B">REPOSITORY: Aadityasingh08/TraceX</text>
+    <text x="345" y="217" fill="#F59E0B" font-weight="700">EXPLORE ➔</text>
+  </g>
+</svg>

@@ -12,14 +12,6 @@
       <stop offset="100%" stop-color="#00F0FF" stop-opacity="0.8"/>
     </linearGradient>
 
-    <filter id="glowMailtrace" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
     <pattern id="gridMailtrace" width="20" height="20" patternUnits="userSpaceOnUse">
       <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#00F0FF" stroke-width="0.5" stroke-opacity="0.06"/>
     </pattern>
@@ -28,7 +20,19 @@
   <style>
     .mono { font-family: 'SF Mono', 'Fira Code', 'Courier New', monospace; }
     .display { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes floatElement {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes floatParticle {
+      0%, 100% { transform: translate(0, 0); opacity: 0.2; }
+      50% { transform: translate(6px, -8px); opacity: 0.7; }
+    }
     @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    .floating-badge { animation: floatElement 3s ease-in-out infinite; }
+    .floating-icon { animation: floatElement 3.5s ease-in-out infinite; }
+    .p1 { animation: floatParticle 4s ease-in-out infinite; }
+    .p2 { animation: floatParticle 3.2s ease-in-out infinite reverse; }
     .live-dot { animation: pulse 2s infinite ease-in-out; }
   </style>
 
@@ -37,22 +41,31 @@
   <rect width="440" height="230" rx="14" fill="url(#gridMailtrace)"/>
   <rect x="2" y="2" width="436" height="226" rx="13" fill="none" stroke="url(#borderMailtrace)" stroke-width="1.5"/>
 
+  <!-- Floating Ambient Particles -->
+  <circle cx="390" cy="50" r="2" fill="#00F0FF" class="p1"/>
+  <circle cx="50" cy="200" r="1.5" fill="#3B82F6" class="p2"/>
+  <circle cx="280" cy="180" r="1.8" fill="#00F0FF" class="p1"/>
+
   <!-- Top Metadata Bar -->
   <g class="mono" font-size="10">
     <rect x="20" y="16" width="140" height="20" rx="4" fill="#00F0FF" fill-opacity="0.12" stroke="#00F0FF" stroke-opacity="0.4" stroke-width="0.8"/>
     <text x="30" y="30" fill="#00F0FF" font-weight="600" letter-spacing="1">CYBER FORENSICS</text>
 
-    <!-- Live Status Pill -->
-    <rect x="315" y="16" width="105" height="20" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
-    <circle cx="328" cy="26" r="3.5" fill="#10B981" class="live-dot"/>
-    <text x="337" y="30" fill="#94A3B8" font-size="9.5" font-weight="600">FLAGSHIP v1.0</text>
+    <!-- Floating Live Status Pill -->
+    <g class="floating-badge">
+      <rect x="315" y="16" width="105" height="20" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="328" cy="26" r="3.5" fill="#10B981" class="live-dot"/>
+      <text x="337" y="30" fill="#94A3B8" font-size="9.5" font-weight="600">FLAGSHIP v1.0</text>
+    </g>
   </g>
 
   <!-- Project Icon + Title -->
   <g>
-    <!-- Icon Circle -->
-    <rect x="20" y="48" width="38" height="38" rx="8" fill="#0F1F38" stroke="#00F0FF" stroke-width="1" stroke-opacity="0.5"/>
-    <text x="30" y="74" font-size="18">🛡️</text>
+    <!-- Floating Icon Circle -->
+    <g class="floating-icon">
+      <rect x="20" y="48" width="38" height="38" rx="8" fill="#0F1F38" stroke="#00F0FF" stroke-width="1" stroke-opacity="0.5"/>
+      <text x="30" y="74" font-size="18">🛡️</text>
+    </g>
 
     <!-- Title -->
     <text x="68" y="70" class="display" font-size="21" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">
