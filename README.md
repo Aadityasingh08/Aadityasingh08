@@ -29,7 +29,7 @@
 <!-- Minimal Quick Anchors -->
 <p align="center">
   <a href="#-executive-dossier"><code>[ DOSSIER ]</code></a> &nbsp;•&nbsp;
-  <a href="#-featured-architectures"><code>[ ARCHITECTURES ]</code></a> &nbsp;•&nbsp;
+  <a href="#-featured-systems"><code>[ SYSTEMS ]</code></a> &nbsp;•&nbsp;
   <a href="#-technical-arsenal"><code>[ ARSENAL ]</code></a> &nbsp;•&nbsp;
   <a href="#-github-telemetry"><code>[ TELEMETRY ]</code></a> &nbsp;•&nbsp;
   <a href="#-signature--manifest"><code>[ SIGNATURE ]</code></a>
@@ -65,62 +65,45 @@
 
 ---
 
-### 🛡️ Featured Architectures
+<a name="-featured-systems"></a>
+### 🛡️ Featured Systems & Flagship Architectures
 
-<table>
-  <thead>
-    <tr>
-      <th width="50%" align="left">System Specification</th>
-      <th width="50%" align="left">System Specification</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="top">
-        <h3>🔍 <a href="https://github.com/Aadityasingh08/MailtraceAI">MailtraceAI</a></h3>
-        <p><b>Next-Gen Email Forensic & Threat Intelligence Platform</b></p>
-        <ul>
-          <li><b>Forensic Parsing:</b> RFC-compliant header parsing with deep SPF, DKIM, and DMARC cryptographic validation.</li>
-          <li><b>IOC Engine:</b> Automated telemetry extracting malicious IPs, domain anomalies, and spoofing indicators.</li>
-          <li><b>Hop Visualization:</b> Interactive visual mapping tracing raw network routing from origin MTA to recipient.</li>
-        </ul>
-        <p><code>TypeScript</code> • <code>Node.js</code> • <code>React</code> • <code>Cyber Forensics</code></p>
-      </td>
-      <td valign="top">
-        <h3>💡 <a href="https://github.com/Aadityasingh08/IdeaForge">IdeaForge</a></h3>
-        <p><b>Autonomous AI Brand Intelligence & VC Evaluation Simulator</b></p>
-        <ul>
-          <li><b>Agentic Strategy:</b> Generative market sentiment analysis and brand strategy construction.</li>
-          <li><b>VC Stress Testing:</b> Algorithmic venture capitalist evaluation engine generating risk scorecards.</li>
-          <li><b>Product Velocity:</b> End-to-end ideation workspace helping founders validate hypotheses before deployment.</li>
-        </ul>
-        <p><code>React</code> • <code>Generative AI</code> • <code>TailwindCSS</code> • <code>REST APIs</code></p>
-      </td>
-    </tr>
-    <tr>
-      <td valign="top">
-        <h3>🚨 <a href="https://github.com/Aadityasingh08/Sahayta-2.0">Sahayta 2.0</a></h3>
-        <p><b>Hyperlocal Crisis Response & Disaster Management Platform</b></p>
-        <ul>
-          <li><b>Emergency Triage:</b> Low-latency AI triage pipeline with immediate Voice SOS audio dispatching.</li>
-          <li><b>Verification Protocol:</b> Cryptographic trust verification layer eliminating hoax alerts during relief ops.</li>
-          <li><b>Field Accessibility:</b> High-contrast light and dark tactical interfaces tailored for crisis conditions.</li>
-        </ul>
-        <p><code>AI Triage</code> • <code>WebAudio API</code> • <code>Crisis Mgmt</code> • <code>Full Stack</code></p>
-      </td>
-      <td valign="top">
-        <h3>⛅ <a href="https://github.com/Aadityasingh08/ForecastX">ForecastX</a></h3>
-        <p><b>Conversational Weather Intelligence Platform</b></p>
-        <ul>
-          <li><b>Microclimate Telemetry:</b> Real-time atmospheric telemetry and natural language disaster forecasts.</li>
-          <li><b>Targeted Alerting:</b> Heuristic anomaly detection calibrated across complex Indian weather patterns.</li>
-          <li><b>Production Edge:</b> Global low-latency edge deployment with aggressive caching layers.</li>
-        </ul>
-        <p><code>Weather APIs</code> • <code>Vercel Edge</code> • <code>React</code> • <code>Modern UI</code></p>
-      </td>
-    </tr>
-  </tbody>
-</table>
+<div align="center">
+
+<!-- Row 1: MailtraceAI & IdeaForge Visual Cards -->
+<p align="center">
+  <a href="https://github.com/Aadityasingh08/MailtraceAI" target="_blank">
+    <img src="./assets/card-mailtrace.svg" width="49%" alt="MailtraceAI Project Card"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/Aadityasingh08/IdeaForge" target="_blank">
+    <img src="./assets/card-ideaforge.svg" width="49%" alt="IdeaForge Project Card"/>
+  </a>
+</p>
+
+<!-- Row 2: Sahayta 2.0 & ForecastX Visual Cards -->
+<p align="center">
+  <a href="https://github.com/Aadityasingh08/Sahayta-2.0" target="_blank">
+    <img src="./assets/card-sahayta.svg" width="49%" alt="Sahayta 2.0 Project Card"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/Aadityasingh08/ForecastX" target="_blank">
+    <img src="./assets/card-forecastx.svg" width="49%" alt="ForecastX Project Card"/>
+  </a>
+</p>
+
+</div>
+
+<details>
+<summary><b>🔍 Click to view Deep-Dive Technical Specifications & Telemetry</b></summary>
+<br/>
+
+- 🛡️ **[MailtraceAI](https://github.com/Aadityasingh08/MailtraceAI)**: Automated RFC-compliant header parsing engine, deep SPF/DKIM/DMARC validation matrix, IOC telemetry correlating raw mail servers to IP geographical endpoints.
+- 💡 **[IdeaForge](https://github.com/Aadityasingh08/IdeaForge)**: Autonomous multi-agent brand intelligence pipeline, algorithmic venture capitalist evaluation engine, generative market sentiment analysis and pitch risk audits.
+- 🚨 **[Sahayta 2.0](https://github.com/Aadityasingh08/Sahayta-2.0)**: Hyperlocal disaster response suite featuring low-latency AI Voice SOS dispatching, decentralized trust consensus to eradicate hoax alerts, and high-contrast tactical dark/light operational modes.
+- ⛅ **[ForecastX](https://github.com/Aadityasingh08/ForecastX)**: Conversational weather intelligence platform with natural language anomaly detection, edge-cached microclimate heuristics tailored for regional India.
+
+</details>
 
 ---
 

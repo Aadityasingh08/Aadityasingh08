@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 230" width="440" height="230">
+  <defs>
+    <linearGradient id="bgSahayta" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14080a"/>
+      <stop offset="60%" stop-color="#240c12"/>
+      <stop offset="100%" stop-color="#0e0507"/>
+    </linearGradient>
+
+    <linearGradient id="borderSahayta" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#FB7185" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.8"/>
+    </linearGradient>
+
+    <pattern id="gridSahayta" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#F43F5E" stroke-width="0.5" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .mono { font-family: 'SF Mono', 'Fira Code', 'Courier New', monospace; }
+    .display { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    .live-dot { animation: pulse 2s infinite ease-in-out; }
+  </style>
+
+  <!-- Card Body -->
+  <rect width="440" height="230" rx="14" fill="url(#bgSahayta)"/>
+  <rect width="440" height="230" rx="14" fill="url(#gridSahayta)"/>
+  <rect x="2" y="2" width="436" height="226" rx="13" fill="none" stroke="url(#borderSahayta)" stroke-width="1.5"/>
+
+  <!-- Top Metadata Bar -->
+  <g class="mono" font-size="10">
+    <rect x="20" y="16" width="145" height="20" rx="4" fill="#F43F5E" fill-opacity="0.12" stroke="#F43F5E" stroke-opacity="0.4" stroke-width="0.8"/>
+    <text x="30" y="30" fill="#FB7185" font-weight="600" letter-spacing="1">CRISIS RESPONSE</text>
+
+    <!-- Live Status Pill -->
+    <rect x="315" y="16" width="105" height="20" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="328" cy="26" r="3.5" fill="#F43F5E" class="live-dot"/>
+    <text x="337" y="30" fill="#CBD5E1" font-size="9.5" font-weight="600">DISASTER OPS</text>
+  </g>
+
+  <!-- Project Icon + Title -->
+  <g>
+    <rect x="20" y="48" width="38" height="38" rx="8" fill="#300d14" stroke="#F43F5E" stroke-width="1" stroke-opacity="0.5"/>
+    <text x="30" y="74" font-size="18">🚨</text>
+
+    <text x="68" y="70" class="display" font-size="21" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">
+      Sahayta 2.0
+    </text>
+    <text x="68" y="85" class="mono" font-size="10" fill="#FB7185" letter-spacing="0.5">
+      hyperlocal.triage // voice-sos
+    </text>
+  </g>
+
+  <!-- Description Body -->
+  <text x="20" y="114" class="display" font-size="12" fill="#E2E8F0" font-weight="500">
+    Hyperlocal Crisis Response &amp; AI Disaster Management Suite.
+  </text>
+  <text x="20" y="132" class="display" font-size="11" fill="#94A3B8">
+    Emergency Voice SOS triage, anti-hoax verification consensus,
+  </text>
+  <text x="20" y="148" class="display" font-size="11" fill="#94A3B8">
+    and tactical high-contrast field operational accessibility.
+  </text>
+
+  <!-- Tech Stack Chips -->
+  <g class="mono" font-size="9.5">
+    <rect x="20" y="166" width="68" height="20" rx="4" fill="#0F172A" stroke="#334155" stroke-width="0.8"/>
+    <text x="28" y="180" fill="#FB7185">AI-Triage</text>
+
+    <rect x="94" y="166" width="78" height="20" rx="4" fill="#0F172A" stroke="#334155" stroke-width="0.8"/>
+    <text x="102" y="180" fill="#38BDF8">WebAudio</text>
+
+    <rect x="178" y="166" width="66" height="20" rx="4" fill="#0F172A" stroke="#334155" stroke-width="0.8"/>
+    <text x="186" y="180" fill="#4ADE80">Node/API</text>
+
+    <rect x="250" y="166" width="80" height="20" rx="4" fill="#0F172A" stroke="#334155" stroke-width="0.8"/>
+    <text x="258" y="180" fill="#FACC15">Crisis-Ops</text>
+  </g>
+
+  <!-- Card Action Footer -->
+  <line x1="20" y1="198" x2="420" y2="198" stroke="#1E293B" stroke-width="0.8"/>
+  <g class="mono" font-size="10">
+    <text x="20" y="217" fill="#64748B">REPOSITORY: Aadityasingh08/Sahayta-2.0</text>
+    <text x="345" y="217" fill="#F43F5E" font-weight="700">EXPLORE ➔</text>
+  </g>
+</svg>

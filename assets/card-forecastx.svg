@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 230" width="440" height="230">
+  <defs>
+    <linearGradient id="bgForecastx" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#051214"/>
+      <stop offset="60%" stop-color="#0a2327"/>
+      <stop offset="100%" stop-color="#040e10"/>
+    </linearGradient>
+
+    <linearGradient id="borderForecastx" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0.8"/>
+    </linearGradient>
+
+    <pattern id="gridForecastx" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#10B981" stroke-width="0.5" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .mono { font-family: 'SF Mono', 'Fira Code', 'Courier New', monospace; }
+    .display { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    .live-dot { animation: pulse 2s infinite ease-in-out; }
+  </style>
+
+  <!-- Card Body -->
+  <rect width="440" height="230" rx="14" fill="url(#bgForecastx)"/>
+  <rect width="440" height="230" rx="14" fill="url(#gridForecastx)"/>
+  <rect x="2" y="2" width="436" height="226" rx="13" fill="none" stroke="url(#borderForecastx)" stroke-width="1.5"/>
+
+  <!-- Top Metadata Bar -->
+  <g class="mono" font-size="10">
+    <rect x="20" y="16" width="165" height="20" rx="4" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.4" stroke-width="0.8"/>
+    <text x="30" y="30" fill="#34D399" font-weight="600" letter-spacing="1">WEATHER INTELLIGENCE</text>
+
+    <!-- Live Status Pill -->
+    <rect x="315" y="16" width="105" height="20" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="328" cy="26" r="3.5" fill="#10B981" class="live-dot"/>
+    <text x="337" y="30" fill="#CBD5E1" font-size="9.5" font-weight="600">EDGE LIVE</text>
+  </g>
+
+  <!-- Project Icon + Title -->
+  <g>
+    <rect x="20" y="48" width="38" height="38" rx="8" fill="#0d282b" stroke="#10B981" stroke-width="1" stroke-opacity="0.5"/>
+    <text x="30" y="74" font-size="18">⛅</text>
+
+    <text x="68" y="70" class="display" font-size="21" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">
+      ForecastX
+    </text>
+    <text x="68" y="85" class="mono" font-size="10" fill="#34D399" letter-spacing="0.5">
+      microclimate.nlp // edge-telemetry
+    </text>
+  </g>
+
+  <!-- Description Body -->
+  <text x="20" y="114" class="display" font-size="12" fill="#E2E8F0" font-weight="500">
+    Conversational Weather Intelligence Platform for India.
+  </text>
+  <text x="20" y="132" class="display" font-size="11" fill="#94A3B8">
+    Natural language microclimate analysis, targeted disaster alert
+  </text>
+  <text x="20" y="148" class="display" font-size="11" fill="#94A3B8">
+    heuristics, and ultra-low-latency edge caching architecture.
+  </text>
+
+  <!-- Tech Stack Chips -->
+  <g class="mono" font-size="9.5">
+    <rect x="20" y="166" width="92" height="20" rx="4" fill="#0F172A" stroke="#334155" stroke-width="0.8"/>
+    <text x="28" y="180" fill="#38BDF8">Weather-APIs</text>
+
+    <rect x="118" y="166" width="80" height="20" rx="4" fill="#0F172A" stroke="#334155" stroke-width="0.8"/>
+    <text x="126" y="180" fill="#34D399">Vercel-Edge</text>
+
+    <rect x="204" y="166" width="56" height="20" rx="4" fill="#0F172A" stroke="#334155" stroke-width="0.8"/>
+    <text x="213" y="180" fill="#60A5FA">React</text>
+
+    <rect x="266" y="166" width="76" height="20" rx="4" fill="#0F172A" stroke="#334155" stroke-width="0.8"/>
+    <text x="274" y="180" fill="#F472B6">Modern-UI</text>
+  </g>
+
+  <!-- Card Action Footer -->
+  <line x1="20" y1="198" x2="420" y2="198" stroke="#1E293B" stroke-width="0.8"/>
+  <g class="mono" font-size="10">
+    <text x="20" y="217" fill="#64748B">REPOSITORY: Aadityasingh08/ForecastX</text>
+    <text x="345" y="217" fill="#10B981" font-weight="700">EXPLORE ➔</text>
+  </g>
+</svg>
