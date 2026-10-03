@@ -29,8 +29,8 @@
 <!-- Minimal Quick Anchors -->
 <p align="center">
   <a href="#-executive-dossier"><code>[ DOSSIER ]</code></a> &nbsp;•&nbsp;
-  <a href="#-featured-systems"><code>[ 12 ARCHITECTURES ]</code></a> &nbsp;•&nbsp;
-  <a href="#-technical-arsenal"><code>[ ARSENAL ]</code></a> &nbsp;•&nbsp;
+  <a href="#-technical-arsenal"><code>[ TECH ARSENAL ]</code></a> &nbsp;•&nbsp;
+  <a href="#-featured-systems"><code>[ 12 SYSTEMS ]</code></a> &nbsp;•&nbsp;
   <a href="#-github-telemetry"><code>[ TELEMETRY ]</code></a> &nbsp;•&nbsp;
   <a href="#-signature--manifest"><code>[ SIGNATURE ]</code></a>
 </p>
@@ -63,6 +63,27 @@
   }
 }
 ```
+
+---
+
+<a name="-technical-arsenal"></a>
+### 🛠️ Technical Arsenal & Engineering Radar
+
+<div align="center">
+
+<!-- Bespoke 4-Quadrant Cyber HUD Tech Arsenal SVG -->
+<img src="./assets/tech-arsenal.svg" width="100%" alt="Technical Arsenal Matrix Specification"/>
+
+<br/><br/>
+
+<!-- Interactive High-Resolution Tooling Grid -->
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,react,nextjs,vite,tailwind,nodejs,express,mongodb,postgres,firebase,supabase,docker,linux,git,github,postman,vercel,figma&perline=11" alt="Skill Matrix" />
+  </a>
+</p>
+
+</div>
 
 ---
 
@@ -163,42 +184,6 @@
 12. ⚙️ **[Aadityasingh08](https://github.com/Aadityasingh08/Aadityasingh08)**: Root system identity, custom vector assets, and architectural profile manifest for the entire developer ecosystem.
 
 </details>
-
----
-
-### 🛠️ Technical Arsenal
-
-<div align="center">
-
-#### 💻 Programming Languages
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,c,html,css&perline=7" alt="Languages"/>
-  </a>
-</p>
-
-#### 🌐 Frontend Engineering & UI
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,redux,sass&perline=6" alt="Frontend"/>
-  </a>
-</p>
-
-#### ⚡ Backend, Distributed Systems & Databases
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase,supabase,prisma&perline=7" alt="Backend"/>
-  </a>
-</p>
-
-#### 🔧 Infrastructure, DevOps & Tooling
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,docker,vercel&perline=7" alt="Tools"/>
-  </a>
-</p>
-
-</div>
 
 ---
 
